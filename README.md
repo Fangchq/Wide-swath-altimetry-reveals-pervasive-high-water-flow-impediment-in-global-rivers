@@ -1,8 +1,8 @@
-# Wide-swath altimetry reveals pervasive high-water flow impediment in global rivers
+# Wide-swath altimetry reveals pervasive high-flow backwater in global rivers
 
 This repository contains the full processing pipeline supporting the paper (in review):
 
-> **Wide-swath altimetry reveals pervasive high-water flow impediment in global rivers**
+> **Wide-swath altimetry reveals pervasive high-flow backwater in global rivers**
 
 The code processes SWOT (Surface Water and Ocean Topography) satellite raster imagery to extract reach-scale water surface elevation (WSE) and water surface slope (WSS) time series across global river reaches, then detects and quantifies backwater-driven stage rise.
 
@@ -16,7 +16,7 @@ The pipeline follows three sequential stages:
 2. **Spatial Filtering and Slope Estimation** — A 5-reach window spatial filter removes terrain-induced WSE anomalies; reach-scale slopes and WSS–WSE correlations are then computed.
 3. **Backwater Analysis** — Reaches with negative WSS–WSE correlation are identified as backwater-affected; backwater-driven WSE rise is quantified by aligning water surface profiles against an upstream normal reference.
 
-A Monte Carlo simulation validates the robustness of WSS variability and flow impediment signatures against observation noise.
+A Monte Carlo simulation validates the robustness of WSS variability and backwater signatures against observation noise.
 
 ---
 
